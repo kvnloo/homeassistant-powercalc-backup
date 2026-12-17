@@ -10524,7 +10524,8 @@
           "aliases": [
             "TRADFRI LED driver, 30 w",
             "ICPSHC24-30EU-IL-1/ICPSHC24-10EU-IL-2",
-            "TRADFRI LED driver, 30 w (ICPSHC24-30EU-IL-1/ICPSHC24-10EU-IL-2"
+            "TRADFRI LED driver, 30 w (ICPSHC24-30EU-IL-1/ICPSHC24-10EU-IL-2",
+            "TRADFRI Driver 30W"
           ],
           "calculation_strategy": "linear",
           "created_at": "2025-02-12T13:05:00Z",
@@ -10553,10 +10554,10 @@
           ],
           "id": "ICPSHC24-30EU-IL-1",
           "manufacturer": "ikea",
-          "updated_at": "2026-08-31T12:33:32",
+          "updated_at": "2026-12-17T09:14:39",
           "max_power": 0.35,
           "sub_profile_count": 0,
-          "hash": "1c2612d081b3acf91ce60365a410bdb5"
+          "hash": "1862cb5a2a399056eb9b37d6146c5d80"
         },
         {
           "aliases": [
